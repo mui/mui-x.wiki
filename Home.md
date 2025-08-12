@@ -1,1 +1,1 @@
-Welcome to the mui-x wiki!
+Welcome to the MUI X wiki!
